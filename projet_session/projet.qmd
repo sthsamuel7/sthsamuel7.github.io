@@ -1,0 +1,120 @@
+---
+title: "Quel est le degré optimal de liberté économique pour l’enrichissement collectif ?"
+format: html
+---
+
+---
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    papersize: letter
+    fontsize: 12pt
+    mainfont: "Times New Roman"
+    linestretch: 1.5
+    geometry:
+      - top=1in
+      - bottom=1in
+      - left=1.25in
+      - right=1.25in
+    lang: fr
+    include-in-header:
+      text: |
+        \usepackage{setspace}
+---
+
+```{=latex}
+\begin{titlepage}
+\singlespacing
+\normalsize
+
+\begin{flushright}
+ST-HILAIRE, SAMUEL
+\end{flushright}
+
+\vspace{1.15in}
+
+\begin{center}
+OUTILS NUMÉRIQUES EN SCIENCES SOCIALES \\[8pt]
+POL-6078
+
+\vspace{1.25in}
+
+QUEL EST LE DEGRÉ OPTIMAL DE LIBERTÉ ÉCONOMIQUE POUR L’ENRICHISSEMENT COLLECTIF
+
+\vspace{1.25in}
+
+PRÉSENTÉ À \\[8pt]
+ADRIEN CLOUTIER
+
+\vspace{0.95in}
+
+Département de science politique \\[8pt]
+Université Laval \\[8pt]
+11/12/2026
+\end{center}
+
+\end{titlepage}
+```
+
+# Question de recherche et hypothèse
+
+Depuis plusieurs décennies, un débat central en matière de liberté économique est le degré de liberté économique nécessaire pour améliorer notre Bien-être économique. En effet, depuis au moins les années 2000 avec les travaux de Cole (2003), qui avancent que la liberté économique est un contributeur majeur à l’augmentation du PIB par habitant, plusieurs auteurs ont abondé dans le même sens. Tout d’abord, Hussain et ses collaborateurs (2016), font le lien direct entre cette augmentation du PIB par habitant identifié par Cole et l’augmentation de la richesse de la population. Ce constat est également partagé par Cebula et coll. (2012), qui identifie un lien similaire entre PIB par habitant et l’enrichissement de la population.
+
+Néanmoins, certains auteurs, comme Altman (2008), avance que malgré ce lien positif, il faut faire attention au degré de liberté optimale à atteindre. En effet, à partir d’un certain niveau de liberté, le PIB par habitant ne serait plus corrélé au degré de liberté et les effets négatifs, comme la corruption des officiels et plus généralement la puissance des acteurs économiques sur la société, serait plus risqué que les avantages (Altman, 2008). Ce risque d’augmentation de la corruption est également identifié par Swaleheen et ses collaborateurs (2007).
+
+Cela entraine la question de savoir quel niveau de liberté économique serait optimal pour maximiser le PIB par habitant sans pour autant subir les contre-coûts de cette ouverture. SI l’on se fie aux postulats tirés de l’article d’Altman (2008), sur une échelle de 1 à 10, le point optimal serait de 5, notre base de données mesurant cet indice sur une échelle de 0 à 100, nous allons adapter notre analyse à notre base donnée et considérer que ce niveau est équivalent à 50/100. C’est sur ce postulat, adapté à la réalité de notre base de données, que nous baserons notre analyse et considèrerons l’hypothèse qu’un degré de liberté économique supérieur à 50/100 n’augmenterait pas de manière significative le PIB par habitant d’un État donné.
+
+Pour élaborer cette revue de littérature, nous avons utilisé la base de données de google scholar, liée à mes accès universitaires, pour trouver de la littérature pertinente sur cet enjeu économique et politique. Nous avons également utilisé Zotero pour conserver les sources pertinentes et pouvoir les citer plus facilement et Antidote pour corriger l’orthographe et a grammaire.
+
+# Collecte des données et méthodologie
+
+Pour ce faire, nous allons réaliser une régression du PIB par habitant en dollars courants de 2010 et de l’indice de liberté économique, à partir de la base de données Quality of gouvernance, afin de voir qu’elle niveau de liberté économique est optimal, donc quel degré de liberté économique donne le meilleur PIB par habitant en moyenne, pour l’ensemble des États sur l’année 2010 (Teorell et coll., 2025). Cette base de données, clé en main, est forte utile puisque déjà existante et possédant les données nous permettant d’opérationnaliser nos deux variables, à savoir le PIB par habitant et l’indice de liberté économique (sur une base de 0 à 100) (Teorell et coll., 2025). Par la suite, nous utiliserons le langage de programmation R, au sein de l’interface Positron, afin d’effectuer cette régression et créer un graphique permettant de visualiser le résultat et montrant clairement le lien ou l’absence de lien entre l’indice de liberté économique et le PIB par habitant (Teorell et coll., 2025). 
+
+# Analyse et Visualisation des données
+
+Tout d’abord, les résultats de cette régression nous permettent d’établir un lien positif modéré ; de 0,34 au test des R multiples, entre les deux variables, avec un intervalle de confiance au T-test supérieur au seuil statistique de 0,05, confirmant la présence ce lien. 
+
+Pour ce qui est du lien plus spécifique entre nos cas d’analyses, si l’on se fie aux à notre visualisation, disponible dans le tableau ci-dessous ; nous pouvons observer une forte distribution des États entre 45 et 65 de l’indice de liberté économique. Cependant, on voit que les États ayant de plus forts PIB par habitant sont deux possédants ayant un indice de liberté économique de plus de 70. Alors que les États aux PIB le plus faibles sont ceux situés dans la zone médiane. La ligne de régression semble clairement montrer une corrélation positive entre un plus grand degré de liberté économique et un PIB par habitant supérieur, même au-delà d’un certains seuil, confirmant le résultat obtenu par notre analyse de donnée et son impact continue. Paradoxalement, on voit que les États avec un indice de liberté économique inférieur à 50 semblent même légèrement plus riches par habitant que ceux situés dans la zone médiane, bien que la faible quantité de données dans cette zone nous empêche d’en tirer des conclusions sérieuses.
+
+![Relation entre le degré de liberté économique et le PIB par habitant (2010)](graph/graph_regression.png){#fig-graphique width=85%}
+
+# Conclusion et discussion
+
+Au regard de cette analyse, nous devons admettre que notre hypothèse semble infirmée et que le degré de liberté économique semble bel et bien avoir un lien avec la richesse par habitant d’un État. De ce fait, nous devons la rejeter et conclure que les limites avancées par Altman (2008), en fonction des données que nous avons étudiées, semblent infirmer et qu’un degré de liberté économique supérieur améliore effectivement le Niveau de PIB par habitant, et ultimement la richesse des individus indépendamment du degré de celle-ci. Il semble donc pertinent pour nos dirigeants politiques de prendre en compte la nécessité d’inciter à une plus grande compétition entre les acteurs économiques, à la vue des bénéfices économiques apparents.
+
+Malgré la critique possible et compréhensible sur l’utilisation du PIB par habitant comme métrique pour mesurer les bénéfices sur la population au détriment d’autre mesure telle que le revenu par habitant, ainsi que la critique possible comme quoi la richesse par habitant n’est pas la seule métrique à prendre ne compte et que des métriques comme la qualité de vie pourrait être plus pertinente, nous sommes tout de même confiants quant aux outils employés et à robustesse de nos résultats. Tout d’abord, ceux-ci sont totalement transparents puisqu’il est possible, en téléchargeant la base donnée utilisée, disponible sur le site quality of governance et en ouvrant google scholar, de trouver l’ensemble des références et des données utilisées pour élaborer ce papier et de reproduire nos résultats, ce qui répond à un des points d’orgue de la rigueur scientifique (Bibeau Gagnon et coll., 2026).
+
+De plus, hormis l’utilisation de Google Scholar pour déterminer la littérature pertinente, nous avons utilisé des logiciels répondant à la philosophie du logiciel libre afin de bâtir notre étude, soit Zotero et le langage de programmation R, nous permettant de produire des résultats avec une accessibilité supérieure aux outils équivalents propriétaire, le tout en pouvant compter sur une importante communauté d’utilisateur de ces logiciels afin d’obtenir des pistes de solution sur l’utilisation de ceux-ci (Bibeau, Gagnon et coll., 2026). Et ce, tout en répondant aux besoins primaires de notre vérification et démonstration empirique qu’est l’analyse de la régression de ces données et leur visualisation par l’entremise d’un graphique
+
+Enfin, dans ce même souci de transparence, nous souhaitons déclarer l’utilisation de l’IA Gemini, modèle Neon 4.0, pour la conception du gabarit de ce document quarto, la tâche soumise à l’IA est disponible à la fin de ce document. Le texte a été écrit initialement sur un document Word, disponible sur le GitHub du site où ce projet est hébergé, dans le dossier dédié à cette recherche : Projet_de_sessionA. Le graphique a été conçu sur le logiciel Positron en R et imprimé en tant qu’image au format .png (également disponible sur le GitHub du site où ce projet est hébergé). Ceux-ci ont par la suite été intégrés au gabarit au sein des sections correspondantes afin de donner ce rendu.
+
+{{< pagebreak >}}
+
+# Références
+
+Altman, M. (2008). How much economic freedom is necessary for economic growth? Theory and evidence. *Economics Bulletin*, 15(2), 1-20.
+
+Bibeau Gagnon, Alexis, Adrien Cloutier, Yannick Dufresne. (2026). *Outil de recherche en science sociales numériques* (Édition 0.9). Presse université laval. https://clessn.github.io/livre-outils/
+
+Cebula, R., Clark, J. R., & Mixon, F. (2012). The impact of economic freedom on per capita real GDP: a study of OECD nation.
+
+Cole, J. H. (2003). Contribution of economic freedom to world economic growth, 1980-99.
+
+Hussain, M. E., & Haque, M. (2016). Impact of economic freedom on the growth rate: A panel data analysis. *Economies*, 4(2), 5.
+
+Swaleheen, Mushfiq us; Stansel, Dean. (2007). Economic freedom, corruption, and growth. *Cato J.*, 27, 343.
+
+Teorell, J., Sundström, A., Holmberg, S., Rothstein, B., Alvarado Pachon, N., Mert, D. C., Lopez Valverde, R., Phiri, V. S., & Gerber, L. (2025). *The Quality of Government standard dataset* (Version Jan25) [Jeu de donnée]. University of Gothenburg, The Quality of Government Institute. https://doi.org/10.18157/QoGStdJan25 (consulté le 8 décembre 2026)
+
+{{< pagebreak >}}
+
+# Tâche soumise à l'IA pour la conception de ce gabarit
+
+Would you create a simple quarto template for an essay from the text in this word document with these characteristics:
+
+-	I would like the first page to be exactly the same (same text size, same format, same font and same distribution in the page).
+
+-	For the other pages of the document, I would like you to divide them into sections with titles using the same as the one in the word document (“Question de recherche et hypothèse”; “Collecte  des données et méthodologie”; “Visualisation des données”; “Conclusion et discussion”; “Références”). 
+
+-	For the section “Visualisation des données”, would you add the require code to add an image (in .png) of a graph?
